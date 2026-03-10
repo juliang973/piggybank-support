@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PiggyBank – Support & Privacy</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #7c3aed;
+      --accent2: #f97316;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #f8f9ff 0%, #eef2ff 100%);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 45%, #fb923c 100%);
+      color: white;
+      border-radius: 28px;
+      padding: 40px 28px;
+      box-shadow: 0 20px 50px rgba(124, 58, 237, 0.18);
+    }
+    .badge {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 40px; line-height: 1.05; }
+    .subtitle { margin: 0; font-size: 18px; line-height: 1.6; opacity: 0.95; }
+    .nav {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+    .nav a {
+      text-decoration: none;
+      color: white;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+    }
+    h2 { margin-top: 0; font-size: 26px; }
+    h3 { margin-bottom: 8px; }
+    p, li { line-height: 1.7; color: var(--text); }
+    .muted { color: var(--muted); }
+    ul { padding-left: 20px; }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 28px;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 8px;
+    }
+    @media (max-width: 640px) {
+      h1 { font-size: 32px; }
+      .hero, .card { border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge">PiggyBank – Kids Money</div>
+      <h1>Support & Privacy</h1>
+      <p class="subtitle">Offizielle Support- und Datenschutzseite für die App PiggyBank. Hier finden Nutzer Hilfe, Kontaktinformationen und unsere Datenschutzangaben.</p>
+      <div class="nav">
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section id="support" class="card">
+        <h2>Support</h2>
+        <p>Danke, dass du PiggyBank nutzt. Die App hilft Kindern dabei, Sparen, Ausgeben und Geldziele spielerisch zu verstehen.</p>
+        <h3>Häufige Fragen</h3>
+        <ul>
+          <li><strong>Funktioniert die App ohne Internet?</strong> Ja. PiggyBank funktioniert offline.</li>
+          <li><strong>Braucht man ein Konto?</strong> Nein. Es ist kein Login erforderlich.</li>
+          <li><strong>Werden persönliche Daten gesammelt?</strong> Nein. Die App sammelt keine persönlichen Daten.</li>
+        </ul>
+        <h3>Kontakt</h3>
+        <p>Bei Fragen oder Problemen kontaktiere uns bitte unter:<br /><strong>support@YOURDOMAIN.com</strong></p>
+        <p class="muted">Ersetze diese E-Mail-Adresse vor dem Veröffentlichen durch deine echte Support-Adresse.</p>
+      </section>
+
+      <section id="privacy" class="card">
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective date:</strong> March 2026</p>
+        <p>PiggyBank respects your privacy. This app is designed to work locally on the device and does not require account creation.</p>
+        <h3>Information We Collect</h3>
+        <p>PiggyBank does not collect, store, or share personal information.</p>
+        <h3>Children’s Privacy</h3>
+        <p>PiggyBank is designed for educational use and does not collect personal data from children or adults.</p>
+        <h3>Third-Party Services</h3>
+        <p>PiggyBank does not use third-party analytics, advertising SDKs, or external tracking services.</p>
+        <h3>Data Storage</h3>
+        <p>Any app data is stored locally on the user’s device only.</p>
+        <h3>Contact</h3>
+        <p>If you have any questions about this Privacy Policy, contact us at:<br /><strong>support@YOURDOMAIN.com</strong></p>
+      </section>
+    </div>
+
+    <div class="footer">
+      © 2026 PiggyBank – Kids Money
+    </div>
+  </div>
+</body>
+</html>
